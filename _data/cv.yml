@@ -1,189 +1,183 @@
+# CV data rendered on the /cv/ page (RenderCV-style format, see _layouts/cv.liquid).
+# The downloadable PDF lives at assets/pdf/JungbaeChun_CV.pdf.
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+  name: Jungbae Chun
+  label: Ph.D. Student, Electrical & Computer Engineering
+  email: jungbaec@umich.edu
+  location: Ann Arbor, MI
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: University of Michigan
+        location: Ann Arbor, MI
+        studyType: Ph.D. in Electrical & Computer Engineering (ECE)
+        start_date: 2022-08
+        end_date: Present
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Advisor: Peter Seiler"
+          - Embedded M.S. conferred Aug 2026
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Korea Advanced Institute of Science and Technology (KAIST)
+        location: Daejeon, KR
+        studyType: B.S. in Electrical Engineering (EE)
+        start_date: 2015-03
+        end_date: 2022-02
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Magna Cum Laude, GPA: 3.97/4.3"
 
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+    Research Interests:
+      - bullet: Control Systems, Robust Control, Optimization, Delay Systems, Safe Control, Machine Learning
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - title: Backup control barrier function synthesis using sum-of-squares reachability
+        summary: "**J. Chun**, S. S. Mousavi, D. E. van Wijk, E. Daş, A. D. Ames, F. Biertümpfel"
+        releaseDate: Under review
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+      - title: Robust time-varying control barrier functions with sector-bounded nonlinearities
+        summary: "F. Biertümpfel, **J. Chun**, P. Seiler"
+        publisher: 65th IEEE Conference on Decision and Control (CDC), Accepted
+        releaseDate: 2026
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+      - title: Time-transformation-based analysis of systems with periodic delay via perturbative expansion
+        summary: "**J. Chun**, S. Kisole, M. M. Peet, P. Seiler"
+        publisher: 2026 American Control Conference (ACC), pp. 2601–2606
+        releaseDate: 2026
+
+      - title: Parameterization of seed functions for equivalent representations of time-varying delay systems
+        summary: "S. Kisole, **J. Chun**, P. Seiler, M. M. Peet"
+        publisher: 2026 American Control Conference (ACC), pp. 4711–4716
+        releaseDate: 2026
+
+    Experience:
+      - company: University of Michigan
+        position: Graduate Student Research Assistant
+        location: Ann Arbor, MI
+        start_date: 2025-06
+        end_date: Present
+        summary: Control barrier function (CBF) project
+        highlights:
+          - Developing robust, time-varying, and backup control barrier function methods.
+
+      - company: University of Michigan
+        position: Graduate Student Research Assistant
+        location: Ann Arbor, MI
+        start_date: 2024-09
+        end_date: Present
+        summary: NSF joint project with Arizona State University
+        highlights:
+          - "Advisors: Peter Seiler (UMich), Matthew Peet (ASU)"
+          - "Joint NSF-funded project: “Robust Control of Large-Scale Networks with Variable Delays Using Partial Integral Equations”"
+
+      - company: University of Michigan
+        position: Graduate Student Research Assistant
+        location: Ann Arbor, MI
+        start_date: 2024-01
+        end_date: 2024-09
+        summary: Optimization-based controller tuning using neural network surrogate models
+        highlights:
+          - "Advisor: Peter Seiler"
+
+      - company: University of Michigan
+        position: Graduate Student Research Assistant
+        location: Ann Arbor, MI
+        start_date: 2023-09
+        end_date: 2023-12
+        summary: LQR optimal control for a system with two sub-systems and two sub-controllers under quantized communication
+        highlights:
+          - "Advisor: Lisa Li"
+
+      - company: University of Michigan
+        position: Graduate Student Research Assistant
+        location: Ann Arbor, MI
+        start_date: 2022-10
+        end_date: 2023-08
+        summary: IFAC research project
+        highlights:
+          - "PIs: Lei Ying, Hun Seok Kim, and Achilleas Anastasopoulos"
+          - Engaged in the Instantaneous Feedback-based Adaptive Communications and Networks (IFAC) project, with a focus on the reinforcement learning (RL) part.
+
+      - company: KAIST
+        position: Undergraduate Research Assistant
+        location: Daejeon, KR
+        start_date: 2021-03
+        end_date: 2021-06
+        summary: B.S. thesis research
+        highlights:
+          - "Advisor: Hye Won Chung"
+          - "Research topic: Curricula learning by using variability as ordering metric"
+
+      - company: Republic of Korea National Military Service
+        position: Social Service Agent
+        location: Seoul, KR
+        start_date: 2018-11
+        end_date: 2020-09
+        highlights:
+          - Assisted adults with brain lesions to engage in rehabilitation programs and social activities.
+          - Supported disabled adults to be ready for lunch, eat meals, and clean up.
+          - Cleaned the elderly care center daily to maintain high-standard hygiene.
+
+      - company: KAIST
+        position: Undergraduate Research Assistant
+        location: Daejeon, KR
+        start_date: 2017-12
+        end_date: 2018-09
+        summary: Individual study
+        highlights:
+          - "Advisor: Jin Woo Shin"
+          - "Research topic: Implementing a DPP (Determinantal Point Process)-based regularization term while training networks"
+
+    Volunteering & Mentoring:
+      - company: MIDAM Scholarship Committee
+        position: Teacher
+        location: Daejeon, KR
+        start_date: 2015-09
+        end_date: 2017-09
+        highlights:
+          - Visited Daejeon Middle and High School and taught at-risk, underprivileged teenage students struggling in math and science.
+          - Served as an after-school mentor and established rapport to guide students in a positive direction.
+
+    Honors and Awards:
+      - title: Rackham Travel Grant
+        awarder: U-M Rackham Graduate School
+        date: 2025-02
+
+      - title: Silver Award, University Students Contest of Mathematics
+        awarder: Korean Mathematical Society
+        date: 2020-12
+
+      - title: Bronze Award, University Students Contest of Mathematics
+        awarder: Korean Mathematical Society
+        date: 2019-12
+
+      - title: National Undergraduate Scholarship
+        awarder: Korea Student Aid Foundation
+        date: 2017-09
+        summary: Awarded to top science and engineering students.
+
+      - title: Academic Achievement Scholarship
+        awarder: Korea Student Aid Foundation
+        date: 2015-09
+        summary: Awarded to science and engineering students with high GPA (Sep 2015, Mar 2016).
+
+    Academic Service:
+      - bullet: Reviewer, IEEE Control Systems Letters (L-CSS), 2026
+      - bullet: Reviewer, IEEE Conference on Decision and Control (CDC), 2026
+      - bullet: Reviewer, IFAC Joint Conference (SSSC–TDS–COSY), 2025
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Programming
+        keywords: Python/PyTorch, C/C++, MATLAB
+      - name: Optimization Tools
+        keywords: CVX, YALMIP, SOSTOOLS
+      - name: Mathematics
+        keywords: Linear Algebra, Probability Theory, Analysis, Statistics
 
     Languages:
-      - name: German
-        summary: "Native speaker"
-
+      - name: Korean
+        summary: Fluent
       - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+        summary: Proficient
+      - name: Japanese
+        summary: Basic
+      - name: Spanish
+        summary: Basic
