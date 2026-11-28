@@ -1,0 +1,9 @@
+# Badge colors for publication venues (keyed by the `abbr` field in papers.bib).
+"CDC":
+  color: "#1565c0"
+
+"ACC":
+  color: "#c2410c"
+
+"Submitted":
+  color: "#6b7280"

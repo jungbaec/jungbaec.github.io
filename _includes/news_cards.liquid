@@ -1,0 +1,47 @@
+{% comment %}
+  News list rendered as cards on the home page.
+  Each file in _news/ provides:
+    date   - used for ordering (and for the stamp unless `stamp` is set)
+    stamp  - optional text shown instead of the date (e.g. just a year)
+    title  - short heading
+    tag    - optional label shown on the right (e.g. Paper, Award)
+    tag_color - optional CSS color for the label and the card accent
+    links  - optional list of {label, url, icon} buttons
+  The file body is the description.
+{% endcomment %}
+<div class="news-cards">
+  {% assign news = site.news | sort: 'date' | reverse %}
+  {% for item in news %}
+    {% assign accent = item.tag_color | default: 'var(--global-theme-color)' %}
+    <div class="news-card" style="--news-accent: {{ accent }};">
+      <div class="news-card-top">
+        <span class="news-card-stamp">
+          {%- if item.stamp -%}{{ item.stamp }}{%- else -%}{{ item.date | date: '%Y · %b' }}{%- endif -%}
+        </span>
+        <span class="news-card-title">{{ item.title }}</span>
+        {% if item.tag %}
+          <span class="news-card-tag">{{ item.tag }}</span>
+        {% endif %}
+      </div>
+      <div class="news-card-desc">{{ item.content | markdownify }}</div>
+      {% if item.links %}
+        <div class="links news-card-links">
+          {% for link in item.links %}
+            <a
+              {% if link.url contains '://' %}
+                href="{{ link.url }}"
+              {% else %}
+                href="{{ link.url | relative_url }}"
+              {% endif %}
+              class="btn btn-sm z-depth-0"
+              role="button"
+            >
+              {%- if link.icon %}<i class="{{ link.icon }}"></i> {% endif -%}
+              {{- link.label -}}
+            </a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>
