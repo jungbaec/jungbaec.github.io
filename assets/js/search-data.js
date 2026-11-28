@@ -33,16 +33,16 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2024-09-01-nsf-asu-project/";
-            },},{id: "news-rackham-travel-grant",
-          title: 'Rackham Travel Grant',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/2025-02-01-rackham-travel-grant/";
             },},{id: "news-started-working-on-control-barrier-functions",
           title: 'Started working on control barrier functions',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2025-06-01-cbf-project/";
+            },},{id: "news-rackham-travel-grant",
+          title: 'Rackham Travel Grant',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-02-01-rackham-travel-grant/";
             },},{id: "news-two-papers-at-acc-2026",
           title: 'Two papers at ACC 2026',
           description: "",
