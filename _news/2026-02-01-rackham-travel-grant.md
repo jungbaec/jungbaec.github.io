@@ -1,5 +1,5 @@
 ---
-date: 2025-02-01
+date: 2026-02-01
 title: Rackham Travel Grant
 tag: Award
 tag_color: "#b8860b"

@@ -169,7 +169,6 @@ exclude:
   - bin/
   - AGENTS.md
   - ANALYTICS.md
-  - CLAUDE.md
   - QUICKSTART.md
   - SEO.md
   - TROUBLESHOOTING.md
