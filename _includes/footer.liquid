@@ -24,7 +24,11 @@
     {% endif %}
 
     <div class="container">
-      {{ footer_contents }}
+      <div class="social">
+        <div class="contact-icons">{% social_links %}</div>
+        <div class="contact-note">{{ site.contact_note }}</div>
+      </div>
+      <div class="footer-copyright">{{ footer_contents }}</div>
     </div>
   </footer>
 {% endif %}
