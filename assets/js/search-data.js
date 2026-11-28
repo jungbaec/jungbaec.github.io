@@ -28,6 +28,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2022-08-01-phd-start/";
+            },},{id: "news-joined-prof-peter-seiler-39-s-group",
+          title: 'Joined Prof. Peter Seiler&amp;#39;s group',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2024-01-01-joined-seiler-group/";
             },},{id: "news-joint-nsf-project-with-arizona-state-university",
           title: 'Joint NSF project with Arizona State University',
           description: "",
